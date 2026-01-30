@@ -1,0 +1,15 @@
+# Node
+frontend/node_modules/
+
+# React build
+frontend/build/
+
+# Spring Boot
+backend/target/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
